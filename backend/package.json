@@ -1,0 +1,30 @@
+{
+  "name": "civic-issue-management-system",
+  "version": "1.0.0",
+  "description": "A civic issue management platform that enables citizens to report public infrastructure problems and helps authorities track, assign, and resolve issues efficiently.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asatvik1958/civic-issue-management-system.git"
+  },
+  "author": "Aditya Satvik Annapantula",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/asatvik1958/civic-issue-management-system/issues"
+  },
+  "homepage": "https://github.com/asatvik1958/civic-issue-management-system#readme",
+  "dependencies": {
+    "@clerk/backend": "^3.7.1",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "joi": "^18.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
