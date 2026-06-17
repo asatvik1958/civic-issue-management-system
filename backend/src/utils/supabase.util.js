@@ -1,4 +1,4 @@
-import { supabase } from "../config/supabaseClient.js";
+import { supabase } from "../config/supabase.client.js";
 import { schemas } from "../schemas/schemas.js";
 
 export async function insertRow(tableName, values) {

@@ -20,6 +20,7 @@
   "homepage": "https://github.com/asatvik1958/civic-issue-management-system#readme",
   "dependencies": {
     "@clerk/backend": "^3.7.1",
+    "@supabase/supabase-js": "^2.108.2",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
